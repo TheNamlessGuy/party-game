@@ -2,6 +2,7 @@
 extends Node
 
 # TODO: Add support for mod versioning
+# TODO: Add support for entrypoint field
 
 class ModMetadata:
   var id: String

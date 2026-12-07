@@ -1,7 +1,10 @@
 -- SPDX-License-Identifier: AGPL-3.0-or-later
+local BasePartyGame = require("api/v1/base_party_game")
 
-function lua_api(obj)
-  obj.y = obj.y + 5
-  local new_obj = godot_api(obj, 50)
-  return new_obj
+DerivedPartyGame = BasePartyGame:new()
+
+function DerivedPartyGame:step()
+  print("Step")
 end
+
+return DerivedPartyGame

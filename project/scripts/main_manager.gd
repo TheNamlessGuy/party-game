@@ -15,6 +15,7 @@ func _on_minigame_finished() -> void:
 
 func _ready() -> void:
   Mods.load_all()
+  LuaPlugins.run_plugin("res://example_plugin.lua")
   party_game_manager.start_minigame.connect(_on_start_minigame)
   minigame_manager.minigame_finished.connect(_on_minigame_finished)
   party_game_manager.load_party_game()

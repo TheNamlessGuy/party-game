@@ -1,0 +1,1 @@
+-- TODO: Inherit base partygame class, override functions as needed
